@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solicite um orçamento de manutenção de computadores, restauração de notebooks ou desenvolvimento web na CBP Tecnologia.">
+    <title>Solicitar Orçamento | CBP TECNOLOGIA</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header class="cabecalho">
+    <div class="container menu">
+        <a class="logo" href="index.html">
+            CBP <span>TECNOLOGIA</span>
+        </a>
+
+        <nav aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="index.html#servicos">Serviços</a>
+            <a href="orcamento.html" class="botao botao-menu">
+                Orçamento
+            </a>
+        </nav>
+    </div>
+</header>
+
+<main class="pagina-orcamento">
+
+    <div class="container">
+
+        <div class="titulo-secao">
+            <span class="destaque">ATENDIMENTO PERSONALIZADO</span>
+            <h1>Solicite seu orçamento</h1>
+            <p>
+                Preencha as informações abaixo.
+                Sua solicitação será preparada
+                para envio pelo WhatsApp.
+            </p>
+        </div>
+
+        <div class="orcamento-layout">
+
+            <form id="formOrcamento" class="formulario">
+
+                <h2>Seus dados</h2>
+
+                <div class="campo">
+                    <label for="nome">Nome completo *</label>
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        maxlength="100"
+                        placeholder="Digite seu nome"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">WhatsApp *</label>
+                    <input
+                        type="tel"
+                        id="telefone"
+                        name="telefone"
+                        maxlength="20"
+                        placeholder="(11) 99999-9999"
+                        autocomplete="tel"
+                        required
+                    >
+                </div>
+
+                <h2>Informações do serviço</h2>
+
+                <div class="campo">
+                    <label for="servico">Serviço desejado *</label>
+
+                    <select id="servico" name="servico" required>
+                        <option value="">Selecione um serviço</option>
+                        <option value="notebook">
+                            Manutenção de Notebook
+                        </option>
+                        <option value="desktop">
+                            Manutenção de Desktop
+                        </option>
+                        <option value="web">
+                            Desenvolvimento de Página Web
+                        </option>
+                        <option value="carcaca">
+                            Restauração de Carcaça de Notebook
+                        </option>
+                    </select>
+                </div>
+
+                <div class="campo" id="campoEquipamento">
+                    <label for="equipamento">
+                        Marca e modelo do equipamento
+                    </label>
+
+                    <input
+                        type="text"
+                        id="equipamento"
+                        name="equipamento"
+                        maxlength="120"
+                        placeholder="Ex.: Dell Inspiron 15"
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="descricao">
+                        Descreva o problema ou projeto *
+                    </label>
+
+                    <textarea
+                        id="descricao"
+                        name="descricao"
+                        rows="6"
+                        maxlength="2000"
+                        placeholder="Explique o que está acontecendo com seu equipamento ou como deseja sua página web."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="campo">
+                    <label for="preferencia">
+                        Melhor período para contato
+                    </label>
+
+                    <select id="preferencia" name="preferencia">
+                        <option value="Qualquer horário">
+                            Qualquer horário
+                        </option>
+                        <option value="Manhã">Manhã</option>
+                        <option value="Tarde">Tarde</option>
+                        <option value="Noite">Noite</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="botao botao-enviar">
+                    📱 Enviar orçamento pelo WhatsApp
+                </button>
+
+                <p class="aviso-formulario">
+                    Ao continuar, o WhatsApp será aberto
+                    com sua mensagem preenchida.
+                    Você precisará tocar em Enviar.
+                </p>
+
+                <p id="mensagemFormulario" role="status" aria-live="polite"></p>
+
+            </form>
+
+            <aside class="painel-contato">
+                <div class="icone-grande">💬</div>
+
+                <h2>Vamos conversar?</h2>
+
+                <p>
+                    A CBP TECNOLOGIA está pronta
+                    para avaliar sua necessidade.
+                </p>
+
+                <div class="informacao">
+                    <strong>WhatsApp</strong>
+                    <span>(11) 94853-6917</span>
+                </div>
+
+                <div class="informacao">
+                    <strong>Serviços</strong>
+                    <span>
+                        Notebooks, desktops,
+                        desenvolvimento web
+                        e restauração de carcaças.
+                    </span>
+                </div>
+
+                <p class="observacao">
+                    O orçamento depende da avaliação
+                    do equipamento ou das informações
+                    do projeto.
+                </p>
+            </aside>
+
+        </div>
+    </div>
+
+</main>
+
+<footer class="rodape">
+    <div class="container">
+        <strong>CBP TECNOLOGIA</strong>
+        <p>Tecnologia, manutenção e soluções digitais para você.</p>
+        <p>© <span id="ano"></span> CBP TECNOLOGIA.</p>
+    </div>
+</footer>
+
+<script src="./js/script.js"></script>
+</body>
+</html>
